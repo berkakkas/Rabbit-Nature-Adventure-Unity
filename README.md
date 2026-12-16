@@ -104,3 +104,16 @@ Rabbit Run is a 3D platformer game developed using Unity and C# for the Computer
 **Developer:** Nevzat Berk Akkas
 
 **Year:** 2026
+## Live Demo
+
+[Play Rabbit Forest Adventure Online](https://berkakkas.github.io/Rabbit-Nature-Adventure-Unity/)
+
+## Performance Analysis
+
+| Test Environment | Observed FPS |
+|---|---|
+| Unity Editor | 140–150 FPS |
+| WebGL (Google Chrome) | 80–90 FPS |
+| Required Target | 30 FPS |
+
+The observed frame rates exceed the minimum performance target specified in the course project requirements.
