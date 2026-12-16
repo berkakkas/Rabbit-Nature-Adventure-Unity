@@ -73,3 +73,18 @@ crashlytics-build.properties
 # Temporary auto-generated Android Assets
 /[Aa]ssets/[Ss]treamingAssets/aa.meta
 /[Aa]ssets/[Ss]treamingAssets/aa/*
+# Unity project subfolder
+RabbitRun_Forest/Library/
+RabbitRun_Forest/Temp/
+RabbitRun_Forest/Obj/
+RabbitRun_Forest/Logs/
+RabbitRun_Forest/UserSettings/
+RabbitRun_Forest/Build/
+RabbitRun_Forest/Builds/
+RabbitRun_Forest/MemoryCaptures/
+RabbitRun_Forest/Recordings/
+
+# Blender backup files
+*.blend1
+*.blend2
+
