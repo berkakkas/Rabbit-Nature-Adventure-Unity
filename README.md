@@ -104,3 +104,60 @@ Rabbit Run is a 3D platformer game developed using Unity and C# for the Computer
 **Developer:** Nevzat Berk Akkas
 
 **Year:** 2026
+## Live Demo
+
+[Play Rabbit Forest Adventure Online](https://berkakkas.github.io/Rabbit-Nature-Adventure-Unity/)
+
+## Performance Analysis
+
+| Test Environment | Observed FPS |
+|---|---|
+| Unity Editor | 140–150 FPS |
+| WebGL (Google Chrome) | 80–90 FPS |
+| Required Target | 30 FPS |
+
+The observed frame rates exceed the minimum performance target specified in the course project requirements.
+## Computer Graphics Requirement Mapping
+
+| Requirement | Implementation | Explanation |
+|---|---|---|
+| Transform Hierarchy | Player / Character rig | Parent-child-grandchild hierarchy |
+| Scripted Transformations | CoinPickup.cs | Translation, rotation and scaling |
+| Quaternion Rotation | PlatformGame.cs | Smooth character rotation |
+| Camera Projection | Main Camera | Perspective and orthographic switching |
+| Custom 3D Model | ForestBridge.obj / ForestBridge.blend | Polygonal bridge model prepared in Blender |
+| Procedural Mesh | BuildCourse editor script | Vertices, triangles, normals and UV coordinates |
+| Bézier Curve | BezierPlatform script | Curved platform movement |
+| PBR Materials | Stone material | Albedo, metallic and normal maps |
+| Animated UV | PlatformGame.cs | Moving water texture |
+| Procedural Texture | BuildCourse editor script | Perlin noise texture generation |
+| Skybox | Sky material | Panoramic HDR environment |
+| Custom Shaders | CoinGlow / CustomLighting | Glow and custom lighting effects |
+| Lighting Model | CustomLighting | Lambert diffuse and Blinn-Phong specular |
+| Light Types | Sun / Point lamp / Finish spotlight | Directional, point and spot lighting |
+| Baked Lighting | Scene Lighting Settings | Precomputed global illumination |
+| Reflection Probe | Scene Reflection Probe | Environmental reflections |
+| Post-processing | Global post-processing / Main Camera | Bloom, ACES, vignette and SMAA |
+| Raycasting | PlatformGame.cs | Mouse-based object selection |
+| Culling | Main Camera / Occlusion data | Rendering optimization |
+| Keyframe Animation | DoorOpening | Animated gate with non-linear easing |
+| Skeletal Animation | Character rig | Skinned rabbit mesh and Animator |
+| Blend Tree | Rabbit Animator | Idle, walk and run animations |
+| Physics | Player Rigidbody / Colliders | Gravity, movement and collisions |
+| Input System | PlatformGame.cs | Keyboard and mouse interaction |
+
+## Technical Explanation
+
+**Model–View–Projection:** The model matrix transforms local coordinates into world coordinates. The view matrix transforms world coordinates into camera space. The projection matrix transforms camera-space coordinates into clip space.
+
+**Quaternions:** Quaternion-based rotation avoids the gimbal lock associated with Euler-angle rotation representations and provides smooth rotational interpolation.
+
+**Texture Filtering:** Trilinear filtering, mipmaps and anisotropic filtering are used to improve texture quality at different distances and viewing angles.
+
+## Credits and AI Disclosure
+
+- HDR environment: Hausdorf Clear Sky, Poly Haven — CC0.
+- https://polyhaven.com/a/hausdorf_clear_sky
+- ChatGPT was used to assist with C# scripts, shader development, procedural geometry, debugging.
+- Unity and Blender were used for project integration, configuration and testing.
+
