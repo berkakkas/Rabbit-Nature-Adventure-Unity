@@ -1,2 +1,8 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+RabbitRun_Forest/**/*.fbx filter=lfs diff=lfs merge=lfs -text
+RabbitRun_Forest/**/*.blend filter=lfs diff=lfs merge=lfs -text
+RabbitRun_Forest/**/*.psd filter=lfs diff=lfs merge=lfs -text
+RabbitRun_Forest/**/*.png filter=lfs diff=lfs merge=lfs -text
+RabbitRun_Forest/**/*.wav filter=lfs diff=lfs merge=lfs -text
+RabbitRun_Forest/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
