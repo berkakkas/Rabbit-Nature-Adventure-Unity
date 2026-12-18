@@ -166,21 +166,19 @@ The observed frame rates exceed the minimum performance target specified in the 
 * https://polyhaven.com/a/hausdorf\_clear\_sky
 * ChatGPT was used to assist with C# scripts, shader development, procedural geometry, debugging.
 * Unity and Blender were used for project integration, configuration and testing.
+## Project Media
 
-**## Project Media**
+![Gameplay](docs/media/01-gameplay.png)
 
-* 
-* !\[Gameplay](docs/media/01-gameplay.png)
-* 
-* !\[Platforms](docs/media/02-platforms.png)
-* 
-* !\[Finish Gate](docs/media/03-finish-gate.png)
-* 
-* \## Animated Preview
-* 
-* !\[Screenshot Montage](docs/media/04-screenshot-montage.gif)
-* 
-* \## Project Overview Video
-* 
-* \[Watch the video](docs/media/05-project-overview.mp4)
+![Platforms](docs/media/02-platforms.png)
+
+![Finish Gate](docs/media/03-finish-gate.png)
+
+## Animated Preview
+
+![Screenshot Montage](docs/media/04-screenshot-montage.gif)
+
+## Project Overview Video
+
+[Watch the video](docs/media/05-project-overview.mp4)****
 
