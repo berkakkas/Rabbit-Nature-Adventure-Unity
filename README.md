@@ -1,5 +1,25 @@
 # Rabbit Run – Forest Adventure
 
+## Live Demo
+
+[Play Rabbit Run Online](https://berkakkas.github.io/Rabbit-Nature-Adventure-Unity/)
+
+[Download Windows Release v1.0](https://github.com/berkakkas/Rabbit-Nature-Adventure-Unity/releases/tag/v1.0)
+
+## Project Information
+
+| Field | Information |
+|---|---|
+| Student Name | Nevzat Berk Akkas |
+| Student ID | 1005415 |
+| University | International Balkan University |
+| Course | Computer Graphics |
+| Semester | Winter 2026/2027 |
+| Lecturer | Asst. Amra Abazi |
+| Game Engine | Unity 6 |
+| Programming Language | C# |
+| 3D Modeling | Blender |
+| Project Type | Individual 3D Platformer |
 ## Project Overview
 
 Rabbit Run is a 3D platformer game developed using Unity and C# for the Computer Graphics course. The player controls a rabbit, explores a forest environment, collects carrots, avoids obstacles, crosses bridges and reaches the finish gate.
