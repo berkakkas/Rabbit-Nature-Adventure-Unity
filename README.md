@@ -182,3 +182,14 @@ The observed frame rates exceed the minimum performance target specified in the 
 
 [Watch the video](docs/media/05-project-overview.mp4)****
 
+
+
+## Project documentation
+
+- [Installation and build](docs/INSTALLATION.md)
+- [Graphics concepts guide](docs/GRAPHICS_GUIDE.md)
+- [Performance observations](docs/PERFORMANCE.md)
+- [Gameplay acceptance checklist](docs/PLAYTEST_CHECKLIST.md)
+- [Final submission checklist](docs/SUBMISSION_CHECKLIST.md)
+
+The animated screenshot montage and project overview video illustrate the project using still images; they are not live gameplay recordings.
